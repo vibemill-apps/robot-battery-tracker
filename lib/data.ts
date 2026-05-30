@@ -35,3 +35,4 @@ export const maintenanceEvents: MaintenanceEvent[] = [
   { date: "2025-03-10", action: "Replaced connector", notes: "Corrosion on terminals" },
   { date: "2025-03-20", action: "Balanced cells", notes: "Cell voltage deviation > 0.1V" },
 ];
+// good enough
